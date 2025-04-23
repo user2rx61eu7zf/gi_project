@@ -1,0 +1,32 @@
+0.0 Creating a grid user entity with name = User_1, and id = 19
+0.0 User_1:Creating 5 Gridlets
+3.0 User_1Sending Gridlet #0 to Res_0
+3.0 User_1Sending Gridlet #1 to Res_0
+218.722599469496 ack = true for Gridlet #1
+218.722599469496 User_1Sending Gridlet #2 to Res_0
+218.722599469496 User_1Sending Gridlet #3 to Res_0
+436.31399893899203 ack = true for Gridlet #3
+436.31399893899203 User_1Sending Gridlet #4 to Res_0
+441.31399893899203 User_1: Receiving Gridlet #0 at time = 441.31399893899203
+441.31399893899203 User_1: Receiving Gridlet #1 at time = 441.31399893899203
+441.31399893899203 User_1: Receiving Gridlet #2 at time = 441.31399893899203
+485.50759893899203 User_1: Receiving Gridlet #3 at time = 485.50759893899203
+565.507598938992 User_1: Receiving Gridlet #4 at time = 565.507598938992
+582.3675989389919 
+-------- User_1 ----------------
+582.3675989389919 Ping information for User_1
+Entity Name	Entry Time	Exit Time	 Bandwidth
+----------------------------------------------------------
+User_1		565,5076        569,5076        1000,000
+router1		569,5176        569,9176        10000,000
+router2		569,9276        573,9276        1000,000
+Res_0		573,9376        577,9376        1000,000
+router2		577,9476        578,3476        10000,000
+router1		578,3576        582,3576        1000,000
+User_1		582,3676            N/A            N/A
+
+Round Trip Time : 12,860 seconds
+Number of Hops  : 3
+Bottleneck Bandwidth : 1000.0 bits/s
+582.3675989389919 -------- User_1 ----------------
+

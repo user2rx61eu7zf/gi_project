@@ -1,0 +1,7 @@
+{
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "c:\\Users\\bfkbfk\\Desktop\\gi\\GridSim5-2\\GridSim\\jars\\gridsim.jar",
+    "c:\\Users\\bfkbfk\\Desktop\\gi\\GridSim5-2\\GridSim\\jars\\simjava2.jar"
+  ]
+}
