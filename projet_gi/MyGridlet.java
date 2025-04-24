@@ -10,17 +10,26 @@ public class MyGridlet extends Gridlet {
     private final int row;
     private final int col;
 
-    public MyGridlet(int[] ligneA, int[] colonneB, int row, int col) {
-        super(
-                row * 1000 + col, // ID unique
-                ligneA.length + (ligneA.length - 1), // nombre d'operations
-                ligneA.length + colonneB.length, // input size 4 pour un vecteur 2 * 2
-                1 // output size 1
-        );
+    public MyGridlet(int id, long length, long fileSize, long outputSize,
+            int[] ligneA, int[] colonneB, int row, int col) {
+        super(id, length, fileSize, outputSize);
         this.ligneA = ligneA;
         this.colonneB = colonneB;
         this.row = row;
         this.col = col;
+    }
+
+    public void setResult(int result) {
+        this.resultat = result;
+    }
+
+    // Accesseurs
+    public int[] getLigneA() {
+        return ligneA;
+    }
+
+    public int[] getColonneB() {
+        return colonneB;
     }
 
     public int getResult() {
@@ -40,7 +49,7 @@ public class MyGridlet extends Gridlet {
         return String.format(
                 "C[%d][%d] = %d (ligneA=%s, colonneB=%s)",
                 row, col, resultat,
-                Arrays.toString(ligneA),
-                Arrays.toString(colonneB));
+                Arrays.toString(getLigneA()),
+                Arrays.toString(getColonneB()));
     }
 }

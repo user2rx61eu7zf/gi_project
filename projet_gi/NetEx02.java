@@ -4,15 +4,24 @@ import gridsim.*;
 import gridsim.net.*;
 import java.util.*;
 
-/**
- * Test Driver class for this example
- */
 public class NetEx02 {
-    /**
-     * Creates main() to run this example
-     */
+
     public static void main(String[] args) {
-        System.out.println("Starting network example ...");
+
+        Scanner scanner = new Scanner(System.in);
+
+        int[] dims = getMatriceDim(scanner);
+
+        int[][] mat1 = genrateRandMatrice(dims[0], dims[1]);
+        int[][] mat2 = genrateRandMatrice(dims[1], dims[2]);
+
+        System.out.println("Matrice 1 :");
+        printMatrice(mat1);
+
+        System.out.println("Matrice 2 :");
+        printMatrice(mat2);
+
+        scanner.close();
 
         try {
             //////////////////////////////////////////
@@ -20,17 +29,16 @@ public class NetEx02 {
             // before creating any entities. We can't run this example without
             // initializing GridSim first. We will get run-time exception
             // error.
-            int num_user = 2; // number of grid users
+            int num_user = 1; // number of grid users
             Calendar calendar = Calendar.getInstance();
 
             // a flag that denotes whether to trace GridSim events or not.
-            boolean trace_flag = true;
+            boolean trace_flag = false;
 
             // Initialize the GridSim package
             System.out.println("Initializing GridSim package");
             GridSim.init(num_user, calendar, trace_flag);
 
-            //////////////////////////////////////////
             // Second step: Creates one or more GridResource entities
 
             double baud_rate = 1000; // bits/sec
@@ -54,14 +62,14 @@ public class NetEx02 {
             // Third step: Creates one or more grid user entities
 
             // number of Gridlets that will be sent to the resource
-            int totalGridlet = 5;
+            int totalGridlet = mat1.length * mat2[0].length;
 
             // create users
             ArrayList userList = new ArrayList(num_user);
             for (i = 0; i < num_user; i++) {
                 // if trace_flag is set to "true", then this experiment will
                 // create User_i.csv where i = 0 ... (num_user-1)
-                NetUser user = new NetUser("User_" + i, totalGridlet, baud_rate,
+                NetUser user = new NetUser("User_" + i, mat1, mat2, totalGridlet, baud_rate,
                         propDelay, mtu, trace_flag);
 
                 // add a user into a list
@@ -266,6 +274,39 @@ public class NetEx02 {
                 System.out.println("======================================\n");
             }
         }
+    }
+
+    private static void printMatrice(int[][] matrix) {
+        for (int[] row : matrix) {
+            for (int val : row)
+                System.out.print(val + "\t");
+            System.out.println();
+        }
+    }
+
+    private static int[][] genrateRandMatrice(int rows, int cols) {
+        int[][] matrix = new int[rows][cols];
+        Random rand = new Random();
+
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                matrix[i][j] = rand.nextInt(10); // Valeurs de 0 à 99
+            }
+        }
+        return matrix;
+    }
+
+    private static int[] getMatriceDim(Scanner scanner) {
+        System.out.print("Entrez le nombre de lignes de la première matrice : ");
+        int rows1 = scanner.nextInt();
+
+        System.out.print("Entrez le nombre de colonnes de la première matrice (et lignes de la 2e) : ");
+        int cols1 = scanner.nextInt();
+
+        System.out.print("Entrez le nombre de colonnes de la deuxième matrice : ");
+        int cols2 = scanner.nextInt();
+
+        return new int[] { rows1, cols1, cols2 };
     }
 
 } // end class

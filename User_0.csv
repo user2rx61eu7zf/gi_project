@@ -1,32 +1,32 @@
 0.0 Creating a grid user entity with name = User_0, and id = 15
 0.0 User_0:Creating 5 Gridlets
-3.0 User_0Sending Gridlet #0 to Res_0
-3.0 User_0Sending Gridlet #1 to Res_0
-205.65699946949601 ack = true for Gridlet #1
-205.65699946949601 User_0Sending Gridlet #2 to Res_0
-205.65699946949601 User_0Sending Gridlet #3 to Res_0
-396.249998938992 ack = true for Gridlet #3
-396.249998938992 User_0Sending Gridlet #4 to Res_0
-401.249998938992 User_0: Receiving Gridlet #0 at time = 401.249998938992
-401.249998938992 User_0: Receiving Gridlet #1 at time = 401.249998938992
-401.249998938992 User_0: Receiving Gridlet #2 at time = 401.249998938992
-445.443598938992 User_0: Receiving Gridlet #3 at time = 445.443598938992
-525.507598938992 User_0: Receiving Gridlet #4 at time = 525.507598938992
-560.707598938992 
+3.0 User_0Sending Gridlet #0 to Res_1
+3.0 User_0Sending Gridlet #1 to Res_1
+142.72259946949603 ack = true for Gridlet #1
+142.72259946949603 User_0Sending Gridlet #2 to Res_1
+142.72259946949603 User_0Sending Gridlet #3 to Res_1
+282.445198938992 ack = true for Gridlet #3
+282.445198938992 User_0Sending Gridlet #4 to Res_1
+287.445198938992 User_0: Receiving Gridlet #0 at time = 287.445198938992
+287.445198938992 User_0: Receiving Gridlet #1 at time = 287.445198938992
+287.445198938992 User_0: Receiving Gridlet #2 at time = 287.445198938992
+318.50919893899203 User_0: Receiving Gridlet #3 at time = 318.50919893899203
+418.16779840848795 User_0: Receiving Gridlet #4 at time = 418.16779840848795
+435.02779840848785 
 -------- User_0 ----------------
-560.707598938992 Ping information for User_0
+435.02779840848785 Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276        533,9276        1000,000
-Res_0		533,9376        556,2776        1000,000
-router2		556,2876        556,6876        10000,000
-router1		556,6976        560,6976        1000,000
-User_0		560,7076            N/A            N/A
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878        426,5878        1000,000
+Res_1		426,5978        430,5978        1000,000
+router2		430,6078        431,0078        10000,000
+router1		431,0178        435,0178        1000,000
+User_0		435,0278            N/A            N/A
 
-Round Trip Time : 31,200 seconds
+Round Trip Time : 12,860 seconds
 Number of Hops  : 3
 Bottleneck Bandwidth : 1000.0 bits/s
-560.707598938992 -------- User_0 ----------------
+435.02779840848785 -------- User_0 ----------------
 

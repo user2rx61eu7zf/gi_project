@@ -5,563 +5,283 @@
 0.0 advertise to router, router1
 5.0 receive router ad from, router1
 16.220000000000002 
-16.220000000000002 receive incoming, Packet #1, out of, 4, with id, 0, from, Output_User_1, to, Res_0, tag, 108, delay, 12.0
+16.220000000000002 receive incoming, Packet #1, out of, 4, with id, 0, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
 16.220000000000002 break this packet into, 1
-16.220000000000002 enqueing, Packet #1, out of, 4, with id, 0, from, Output_User_1, to, Res_0, tag, 108
-17.42 
-17.42 receive incoming, Packet #1, out of, 4, with id, 0, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
-17.42 break this packet into, 1
-17.42 enqueing, Packet #1, out of, 4, with id, 0, from, Output_User_0, to, Res_0, tag, 108
-28.220000000000002 dequeuing, Packet #1, out of, 4, with id, 0, from, Output_User_1, to, Res_0, tag, 108
+16.220000000000002 enqueing, Packet #1, out of, 4, with id, 0, from, Output_User_0, to, Res_1, tag, 108
+28.220000000000002 dequeuing, Packet #1, out of, 4, with id, 0, from, Output_User_0, to, Res_1, tag, 108
 28.220000000000002 
-28.220000000000002 receive incoming, Packet #2, out of, 4, with id, 1, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
+28.220000000000002 receive incoming, Packet #2, out of, 4, with id, 1, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
 28.220000000000002 break this packet into, 1
-28.220000000000002 enqueing, Packet #2, out of, 4, with id, 1, from, Output_User_0, to, Res_0, tag, 108
-29.42 
-29.42 receive incoming, Packet #2, out of, 4, with id, 1, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-29.42 break this packet into, 1
-29.42 enqueing, Packet #2, out of, 4, with id, 1, from, Output_User_1, to, Res_0, tag, 108
-40.22 dequeuing, Packet #1, out of, 4, with id, 0, from, Output_User_0, to, Res_0, tag, 108
+28.220000000000002 enqueing, Packet #2, out of, 4, with id, 1, from, Output_User_0, to, Res_1, tag, 108
+40.22 dequeuing, Packet #2, out of, 4, with id, 1, from, Output_User_0, to, Res_1, tag, 108
 40.22 
-40.22 receive incoming, Packet #3, out of, 4, with id, 2, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
+40.22 receive incoming, Packet #3, out of, 4, with id, 2, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
 40.22 break this packet into, 1
-40.22 enqueing, Packet #3, out of, 4, with id, 2, from, Output_User_1, to, Res_0, tag, 108
-41.42 
-41.42 receive incoming, Packet #3, out of, 4, with id, 2, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
-41.42 break this packet into, 1
-41.42 enqueing, Packet #3, out of, 4, with id, 2, from, Output_User_0, to, Res_0, tag, 108
+40.22 enqueing, Packet #3, out of, 4, with id, 2, from, Output_User_0, to, Res_1, tag, 108
 51.419999999999995 
-51.419999999999995 receive incoming, Packet #4, out of, 4, with id, 3, from, Output_User_0, to, Res_0, tag, 21, delay, 0.0
+51.419999999999995 receive incoming, Packet #4, out of, 4, with id, 3, from, Output_User_0, to, Res_1, tag, 21, delay, 0.0
 51.419999999999995 break this packet into, 1
-51.419999999999995 enqueing, Packet #4, out of, 4, with id, 3, from, Output_User_0, to, Res_0, tag, 21
-51.81999999999999 
-51.81999999999999 receive incoming, Packet #4, out of, 4, with id, 3, from, Output_User_1, to, Res_0, tag, 21, delay, 0.0
-51.81999999999999 break this packet into, 1
-51.81999999999999 enqueing, Packet #4, out of, 4, with id, 3, from, Output_User_1, to, Res_0, tag, 21
-52.22 dequeuing, Packet #2, out of, 4, with id, 1, from, Output_User_0, to, Res_0, tag, 108
+51.419999999999995 enqueing, Packet #4, out of, 4, with id, 3, from, Output_User_0, to, Res_1, tag, 21
+52.22 dequeuing, Packet #3, out of, 4, with id, 2, from, Output_User_0, to, Res_1, tag, 108
 56.22 
-56.22 receive incoming, Packet #1, out of, 4, with id, 4, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
+56.22 receive incoming, Packet #1, out of, 4, with id, 4, from, Output_User_0, to, Res_1, tag, 108, delay, 0.0
 56.22 break this packet into, 1
-56.22 enqueing, Packet #1, out of, 4, with id, 4, from, Output_User_0, to, Res_0, tag, 108
-57.42 
-57.42 receive incoming, Packet #1, out of, 4, with id, 4, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-57.42 break this packet into, 1
-57.42 enqueing, Packet #1, out of, 4, with id, 4, from, Output_User_1, to, Res_0, tag, 108
-64.22 dequeuing, Packet #2, out of, 4, with id, 1, from, Output_User_1, to, Res_0, tag, 108
+56.22 enqueing, Packet #1, out of, 4, with id, 4, from, Output_User_0, to, Res_1, tag, 108
+64.22 dequeuing, Packet #4, out of, 4, with id, 3, from, Output_User_0, to, Res_1, tag, 21
+68.22 dequeuing, Packet #1, out of, 4, with id, 4, from, Output_User_0, to, Res_1, tag, 108
 68.22000000000001 
-68.22000000000001 receive incoming, Packet #2, out of, 4, with id, 5, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
+68.22000000000001 receive incoming, Packet #2, out of, 4, with id, 5, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
 68.22000000000001 break this packet into, 1
-68.22000000000001 enqueing, Packet #2, out of, 4, with id, 5, from, Output_User_0, to, Res_0, tag, 108
-69.42000000000002 
-69.42000000000002 receive incoming, Packet #2, out of, 4, with id, 5, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-69.42000000000002 break this packet into, 1
-69.42000000000002 enqueing, Packet #2, out of, 4, with id, 5, from, Output_User_1, to, Res_0, tag, 108
-76.22 dequeuing, Packet #3, out of, 4, with id, 2, from, Output_User_1, to, Res_0, tag, 108
+68.22000000000001 enqueing, Packet #2, out of, 4, with id, 5, from, Output_User_0, to, Res_1, tag, 108
+80.22000000000001 dequeuing, Packet #2, out of, 4, with id, 5, from, Output_User_0, to, Res_1, tag, 108
 80.22000000000001 
-80.22000000000001 receive incoming, Packet #3, out of, 4, with id, 6, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
+80.22000000000001 receive incoming, Packet #3, out of, 4, with id, 6, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
 80.22000000000001 break this packet into, 1
-80.22000000000001 enqueing, Packet #3, out of, 4, with id, 6, from, Output_User_0, to, Res_0, tag, 108
-81.42000000000002 
-81.42000000000002 receive incoming, Packet #3, out of, 4, with id, 6, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-81.42000000000002 break this packet into, 1
-81.42000000000002 enqueing, Packet #3, out of, 4, with id, 6, from, Output_User_1, to, Res_0, tag, 108
-88.22 dequeuing, Packet #3, out of, 4, with id, 2, from, Output_User_0, to, Res_0, tag, 108
+80.22000000000001 enqueing, Packet #3, out of, 4, with id, 6, from, Output_User_0, to, Res_1, tag, 108
+89.50259946949603 
+89.50259946949603 receive incoming, Packet #1, out of, 4, with id, 0, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+89.50259946949603 break this packet into, 1
+89.50259946949603 enqueing, Packet #1, out of, 4, with id, 0, from, Output_Res_1, to, User_0, tag, 108
+90.70259946949604 dequeuing, Packet #1, out of, 4, with id, 0, from, Output_Res_1, to, User_0, tag, 108
 91.42000000000002 
-91.42000000000002 receive incoming, Packet #4, out of, 4, with id, 7, from, Output_User_1, to, Res_0, tag, 22, delay, 0.0
+91.42000000000002 receive incoming, Packet #4, out of, 4, with id, 7, from, Output_User_0, to, Res_1, tag, 22, delay, 0.0
 91.42000000000002 break this packet into, 1
-91.42000000000002 enqueing, Packet #4, out of, 4, with id, 7, from, Output_User_1, to, Res_0, tag, 22
-91.82000000000002 
-91.82000000000002 receive incoming, Packet #4, out of, 4, with id, 7, from, Output_User_0, to, Res_0, tag, 22, delay, 0.0
-91.82000000000002 break this packet into, 1
-91.82000000000002 enqueing, Packet #4, out of, 4, with id, 7, from, Output_User_0, to, Res_0, tag, 22
-100.22 dequeuing, Packet #4, out of, 4, with id, 3, from, Output_User_0, to, Res_0, tag, 21
-104.22 dequeuing, Packet #4, out of, 4, with id, 3, from, Output_User_1, to, Res_0, tag, 21
-108.22 dequeuing, Packet #1, out of, 4, with id, 4, from, Output_User_0, to, Res_0, tag, 108
-120.22 dequeuing, Packet #1, out of, 4, with id, 4, from, Output_User_1, to, Res_0, tag, 108
+91.42000000000002 enqueing, Packet #4, out of, 4, with id, 7, from, Output_User_0, to, Res_1, tag, 22
+92.22000000000001 dequeuing, Packet #3, out of, 4, with id, 6, from, Output_User_0, to, Res_1, tag, 108
+101.50259946949603 
+101.50259946949603 receive incoming, Packet #2, out of, 4, with id, 1, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+101.50259946949603 break this packet into, 1
+101.50259946949603 enqueing, Packet #2, out of, 4, with id, 1, from, Output_Res_1, to, User_0, tag, 108
+102.70259946949604 dequeuing, Packet #2, out of, 4, with id, 1, from, Output_Res_1, to, User_0, tag, 108
+104.22000000000001 dequeuing, Packet #4, out of, 4, with id, 7, from, Output_User_0, to, Res_1, tag, 22
+113.50259946949603 
+113.50259946949603 receive incoming, Packet #3, out of, 4, with id, 2, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+113.50259946949603 break this packet into, 1
+113.50259946949603 enqueing, Packet #3, out of, 4, with id, 2, from, Output_Res_1, to, User_0, tag, 108
+114.70259946949604 dequeuing, Packet #3, out of, 4, with id, 2, from, Output_Res_1, to, User_0, tag, 108
 125.50259946949603 
-125.50259946949603 receive incoming, Packet #1, out of, 4, with id, 0, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
+125.50259946949603 receive incoming, Packet #4, out of, 4, with id, 3, from, Output_Res_1, to, User_0, tag, 20, delay, 0.4
 125.50259946949603 break this packet into, 1
-125.50259946949603 enqueing, Packet #1, out of, 4, with id, 0, from, Output_Res_0, to, User_0, tag, 108
-126.70259946949604 dequeuing, Packet #1, out of, 4, with id, 0, from, Output_Res_0, to, User_0, tag, 108
-132.22 dequeuing, Packet #2, out of, 4, with id, 5, from, Output_User_0, to, Res_0, tag, 108
-137.50259946949603 
-137.50259946949603 receive incoming, Packet #2, out of, 4, with id, 1, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-137.50259946949603 break this packet into, 1
-137.50259946949603 enqueing, Packet #2, out of, 4, with id, 1, from, Output_Res_0, to, User_0, tag, 108
-138.70259946949602 dequeuing, Packet #2, out of, 4, with id, 1, from, Output_Res_0, to, User_0, tag, 108
-144.22 dequeuing, Packet #2, out of, 4, with id, 5, from, Output_User_1, to, Res_0, tag, 108
-149.50259946949603 
-149.50259946949603 receive incoming, Packet #3, out of, 4, with id, 2, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-149.50259946949603 break this packet into, 1
-149.50259946949603 enqueing, Packet #3, out of, 4, with id, 2, from, Output_Res_0, to, User_0, tag, 108
-150.70259946949602 dequeuing, Packet #3, out of, 4, with id, 2, from, Output_Res_0, to, User_0, tag, 108
-156.22 dequeuing, Packet #3, out of, 4, with id, 6, from, Output_User_0, to, Res_0, tag, 108
-161.50259946949603 
-161.50259946949603 receive incoming, Packet #4, out of, 4, with id, 3, from, Output_Res_0, to, User_0, tag, 20, delay, 0.4
-161.50259946949603 break this packet into, 1
-161.50259946949603 enqueing, Packet #4, out of, 4, with id, 3, from, Output_Res_0, to, User_0, tag, 20
-161.90259946949604 dequeuing, Packet #4, out of, 4, with id, 3, from, Output_Res_0, to, User_0, tag, 20
-165.50259946949603 
-165.50259946949603 receive incoming, Packet #1, out of, 4, with id, 4, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-165.50259946949603 break this packet into, 1
-165.50259946949603 enqueing, Packet #1, out of, 4, with id, 4, from, Output_Res_0, to, User_1, tag, 108
-166.70259946949602 dequeuing, Packet #1, out of, 4, with id, 4, from, Output_Res_0, to, User_1, tag, 108
-168.22 dequeuing, Packet #3, out of, 4, with id, 6, from, Output_User_1, to, Res_0, tag, 108
-177.50259946949603 
-177.50259946949603 receive incoming, Packet #2, out of, 4, with id, 5, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-177.50259946949603 break this packet into, 1
-177.50259946949603 enqueing, Packet #2, out of, 4, with id, 5, from, Output_Res_0, to, User_1, tag, 108
-178.70259946949602 dequeuing, Packet #2, out of, 4, with id, 5, from, Output_Res_0, to, User_1, tag, 108
-180.22 dequeuing, Packet #4, out of, 4, with id, 7, from, Output_User_1, to, Res_0, tag, 22
-184.22 dequeuing, Packet #4, out of, 4, with id, 7, from, Output_User_0, to, Res_0, tag, 22
-189.50259946949603 
-189.50259946949603 receive incoming, Packet #3, out of, 4, with id, 6, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-189.50259946949603 break this packet into, 1
-189.50259946949603 enqueing, Packet #3, out of, 4, with id, 6, from, Output_Res_0, to, User_1, tag, 108
-190.70259946949602 dequeuing, Packet #3, out of, 4, with id, 6, from, Output_Res_0, to, User_1, tag, 108
-201.50259946949603 
-201.50259946949603 receive incoming, Packet #4, out of, 4, with id, 7, from, Output_Res_0, to, User_1, tag, 20, delay, 0.4
-201.50259946949603 break this packet into, 1
-201.50259946949603 enqueing, Packet #4, out of, 4, with id, 7, from, Output_Res_0, to, User_1, tag, 20
-201.90259946949604 dequeuing, Packet #4, out of, 4, with id, 7, from, Output_Res_0, to, User_1, tag, 20
-205.50259946949603 
-205.50259946949603 receive incoming, Packet #1, out of, 1, with id, 8, from, Output_Res_0, to, User_1, tag, 22, delay, 0.0064
-205.50259946949603 break this packet into, 1
-205.50259946949603 enqueing, Packet #1, out of, 1, with id, 8, from, Output_Res_0, to, User_1, tag, 22
-205.50899946949605 dequeuing, Packet #1, out of, 1, with id, 8, from, Output_Res_0, to, User_1, tag, 22
-205.56659946949603 
-205.56659946949603 receive incoming, Packet #1, out of, 1, with id, 9, from, Output_Res_0, to, User_0, tag, 22, delay, 0.0064
-205.56659946949603 break this packet into, 1
-205.56659946949603 enqueing, Packet #1, out of, 1, with id, 9, from, Output_Res_0, to, User_0, tag, 22
-205.57299946949604 dequeuing, Packet #1, out of, 1, with id, 9, from, Output_Res_0, to, User_0, tag, 22
-205.63059946949602 
-205.63059946949602 receive incoming, Packet #1, out of, 4, with id, 10, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-205.63059946949602 break this packet into, 1
-205.63059946949602 enqueing, Packet #1, out of, 4, with id, 10, from, Output_Res_0, to, User_1, tag, 108
-206.830599469496 dequeuing, Packet #1, out of, 4, with id, 10, from, Output_Res_0, to, User_1, tag, 108
-217.63059946949602 
-217.63059946949602 receive incoming, Packet #2, out of, 4, with id, 11, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-217.63059946949602 break this packet into, 1
-217.63059946949602 enqueing, Packet #2, out of, 4, with id, 11, from, Output_Res_0, to, User_1, tag, 108
-218.830599469496 dequeuing, Packet #2, out of, 4, with id, 11, from, Output_Res_0, to, User_1, tag, 108
-218.87699946949598 
-218.87699946949598 receive incoming, Packet #1, out of, 4, with id, 8, from, Output_User_0, to, Res_0, tag, 108, delay, 12.0
-218.87699946949598 break this packet into, 1
-218.87699946949598 enqueing, Packet #1, out of, 4, with id, 8, from, Output_User_0, to, Res_0, tag, 108
-229.63059946949602 
-229.63059946949602 receive incoming, Packet #3, out of, 4, with id, 12, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-229.63059946949602 break this packet into, 1
-229.63059946949602 enqueing, Packet #3, out of, 4, with id, 12, from, Output_Res_0, to, User_1, tag, 108
-230.830599469496 dequeuing, Packet #3, out of, 4, with id, 12, from, Output_Res_0, to, User_1, tag, 108
-230.87699946949598 dequeuing, Packet #1, out of, 4, with id, 8, from, Output_User_0, to, Res_0, tag, 108
-230.87699946949598 
-230.87699946949598 receive incoming, Packet #2, out of, 4, with id, 9, from, Output_User_0, to, Res_0, tag, 108, delay, 12.0
-230.87699946949598 break this packet into, 1
-230.87699946949598 enqueing, Packet #2, out of, 4, with id, 9, from, Output_User_0, to, Res_0, tag, 108
-232.07699946949597 
-232.07699946949597 receive incoming, Packet #1, out of, 4, with id, 8, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-232.07699946949597 break this packet into, 1
-232.07699946949597 enqueing, Packet #1, out of, 4, with id, 8, from, Output_User_1, to, Res_0, tag, 108
-241.63059946949602 
-241.63059946949602 receive incoming, Packet #4, out of, 4, with id, 13, from, Output_Res_0, to, User_1, tag, 20, delay, 0.4
-241.63059946949602 break this packet into, 1
-241.63059946949602 enqueing, Packet #4, out of, 4, with id, 13, from, Output_Res_0, to, User_1, tag, 20
-242.03059946949602 dequeuing, Packet #4, out of, 4, with id, 13, from, Output_Res_0, to, User_1, tag, 20
-242.87699946949598 dequeuing, Packet #2, out of, 4, with id, 9, from, Output_User_0, to, Res_0, tag, 108
-242.87699946949598 
-242.87699946949598 receive incoming, Packet #3, out of, 4, with id, 10, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
-242.87699946949598 break this packet into, 1
-242.87699946949598 enqueing, Packet #3, out of, 4, with id, 10, from, Output_User_0, to, Res_0, tag, 108
-244.07699946949597 
-244.07699946949597 receive incoming, Packet #2, out of, 4, with id, 9, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-244.07699946949597 break this packet into, 1
-244.07699946949597 enqueing, Packet #2, out of, 4, with id, 9, from, Output_User_1, to, Res_0, tag, 108
-245.63059946949602 
-245.63059946949602 receive incoming, Packet #1, out of, 4, with id, 14, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-245.63059946949602 break this packet into, 1
-245.63059946949602 enqueing, Packet #1, out of, 4, with id, 14, from, Output_Res_0, to, User_0, tag, 108
-246.830599469496 dequeuing, Packet #1, out of, 4, with id, 14, from, Output_Res_0, to, User_0, tag, 108
-254.076999469496 
-254.076999469496 receive incoming, Packet #4, out of, 4, with id, 11, from, Output_User_0, to, Res_0, tag, 21, delay, 0.0
-254.076999469496 break this packet into, 1
-254.076999469496 enqueing, Packet #4, out of, 4, with id, 11, from, Output_User_0, to, Res_0, tag, 21
-254.87699946949598 dequeuing, Packet #1, out of, 4, with id, 8, from, Output_User_1, to, Res_0, tag, 108
-255.94259946949597 
-255.94259946949597 receive incoming, Packet #3, out of, 4, with id, 10, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-255.94259946949597 break this packet into, 1
-255.94259946949597 enqueing, Packet #3, out of, 4, with id, 10, from, Output_User_1, to, Res_0, tag, 108
-257.630599469496 
-257.630599469496 receive incoming, Packet #2, out of, 4, with id, 15, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-257.630599469496 break this packet into, 1
-257.630599469496 enqueing, Packet #2, out of, 4, with id, 15, from, Output_Res_0, to, User_0, tag, 108
-258.830599469496 dequeuing, Packet #2, out of, 4, with id, 15, from, Output_Res_0, to, User_0, tag, 108
-258.87699946949596 
-258.87699946949596 receive incoming, Packet #1, out of, 4, with id, 12, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
-258.87699946949596 break this packet into, 1
-258.87699946949596 enqueing, Packet #1, out of, 4, with id, 12, from, Output_User_0, to, Res_0, tag, 108
-266.876999469496 dequeuing, Packet #3, out of, 4, with id, 10, from, Output_User_0, to, Res_0, tag, 108
-267.14259946949596 
-267.14259946949596 receive incoming, Packet #4, out of, 4, with id, 11, from, Output_User_1, to, Res_0, tag, 21, delay, 0.0
-267.14259946949596 break this packet into, 1
-267.14259946949596 enqueing, Packet #4, out of, 4, with id, 11, from, Output_User_1, to, Res_0, tag, 21
-269.630599469496 
-269.630599469496 receive incoming, Packet #3, out of, 4, with id, 16, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-269.630599469496 break this packet into, 1
-269.630599469496 enqueing, Packet #3, out of, 4, with id, 16, from, Output_Res_0, to, User_0, tag, 108
-270.830599469496 dequeuing, Packet #3, out of, 4, with id, 16, from, Output_Res_0, to, User_0, tag, 108
-270.87699946949596 
-270.87699946949596 receive incoming, Packet #2, out of, 4, with id, 13, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
-270.87699946949596 break this packet into, 1
-270.87699946949596 enqueing, Packet #2, out of, 4, with id, 13, from, Output_User_0, to, Res_0, tag, 108
-272.07699946949595 
-272.07699946949595 receive incoming, Packet #1, out of, 4, with id, 12, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-272.07699946949595 break this packet into, 1
-272.07699946949595 enqueing, Packet #1, out of, 4, with id, 12, from, Output_User_1, to, Res_0, tag, 108
-278.876999469496 dequeuing, Packet #2, out of, 4, with id, 9, from, Output_User_1, to, Res_0, tag, 108
-281.630599469496 
-281.630599469496 receive incoming, Packet #4, out of, 4, with id, 17, from, Output_Res_0, to, User_0, tag, 20, delay, 0.4
-281.630599469496 break this packet into, 1
-281.630599469496 enqueing, Packet #4, out of, 4, with id, 17, from, Output_Res_0, to, User_0, tag, 20
-282.030599469496 dequeuing, Packet #4, out of, 4, with id, 17, from, Output_Res_0, to, User_0, tag, 20
-282.87699946949596 
-282.87699946949596 receive incoming, Packet #3, out of, 4, with id, 14, from, Output_User_0, to, Res_0, tag, 108, delay, 0.0
-282.87699946949596 break this packet into, 1
-282.87699946949596 enqueing, Packet #3, out of, 4, with id, 14, from, Output_User_0, to, Res_0, tag, 108
-284.07699946949595 
-284.07699946949595 receive incoming, Packet #2, out of, 4, with id, 13, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-284.07699946949595 break this packet into, 1
-284.07699946949595 enqueing, Packet #2, out of, 4, with id, 13, from, Output_User_1, to, Res_0, tag, 108
-290.876999469496 dequeuing, Packet #4, out of, 4, with id, 11, from, Output_User_0, to, Res_0, tag, 21
-294.07699946949595 
-294.07699946949595 receive incoming, Packet #4, out of, 4, with id, 15, from, Output_User_0, to, Res_0, tag, 22, delay, 0.0
-294.07699946949595 break this packet into, 1
-294.07699946949595 enqueing, Packet #4, out of, 4, with id, 15, from, Output_User_0, to, Res_0, tag, 22
-294.876999469496 dequeuing, Packet #3, out of, 4, with id, 10, from, Output_User_1, to, Res_0, tag, 108
-295.942599469496 
-295.942599469496 receive incoming, Packet #3, out of, 4, with id, 14, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-295.942599469496 break this packet into, 1
-295.942599469496 enqueing, Packet #3, out of, 4, with id, 14, from, Output_User_1, to, Res_0, tag, 108
-306.876999469496 dequeuing, Packet #1, out of, 4, with id, 12, from, Output_User_0, to, Res_0, tag, 108
-307.14259946949596 
-307.14259946949596 receive incoming, Packet #4, out of, 4, with id, 15, from, Output_User_1, to, Res_0, tag, 22, delay, 0.0
-307.14259946949596 break this packet into, 1
-307.14259946949596 enqueing, Packet #4, out of, 4, with id, 15, from, Output_User_1, to, Res_0, tag, 22
-316.159598938992 
-316.159598938992 receive incoming, Packet #1, out of, 4, with id, 18, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-316.159598938992 break this packet into, 1
-316.159598938992 enqueing, Packet #1, out of, 4, with id, 18, from, Output_Res_0, to, User_0, tag, 108
-317.359598938992 dequeuing, Packet #1, out of, 4, with id, 18, from, Output_Res_0, to, User_0, tag, 108
-318.876999469496 dequeuing, Packet #4, out of, 4, with id, 11, from, Output_User_1, to, Res_0, tag, 21
-322.876999469496 dequeuing, Packet #2, out of, 4, with id, 13, from, Output_User_0, to, Res_0, tag, 108
-328.159598938992 
-328.159598938992 receive incoming, Packet #2, out of, 4, with id, 19, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-328.159598938992 break this packet into, 1
-328.159598938992 enqueing, Packet #2, out of, 4, with id, 19, from, Output_Res_0, to, User_0, tag, 108
-329.359598938992 dequeuing, Packet #2, out of, 4, with id, 19, from, Output_Res_0, to, User_0, tag, 108
-334.876999469496 dequeuing, Packet #1, out of, 4, with id, 12, from, Output_User_1, to, Res_0, tag, 108
-340.159598938992 
-340.159598938992 receive incoming, Packet #3, out of, 4, with id, 20, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-340.159598938992 break this packet into, 1
-340.159598938992 enqueing, Packet #3, out of, 4, with id, 20, from, Output_Res_0, to, User_0, tag, 108
-341.359598938992 dequeuing, Packet #3, out of, 4, with id, 20, from, Output_Res_0, to, User_0, tag, 108
-346.876999469496 dequeuing, Packet #3, out of, 4, with id, 14, from, Output_User_0, to, Res_0, tag, 108
-352.159598938992 
-352.159598938992 receive incoming, Packet #4, out of, 4, with id, 21, from, Output_Res_0, to, User_0, tag, 20, delay, 0.4
-352.159598938992 break this packet into, 1
-352.159598938992 enqueing, Packet #4, out of, 4, with id, 21, from, Output_Res_0, to, User_0, tag, 20
-352.559598938992 dequeuing, Packet #4, out of, 4, with id, 21, from, Output_Res_0, to, User_0, tag, 20
-356.159598938992 
-356.159598938992 receive incoming, Packet #1, out of, 4, with id, 22, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-356.159598938992 break this packet into, 1
-356.159598938992 enqueing, Packet #1, out of, 4, with id, 22, from, Output_Res_0, to, User_1, tag, 108
-357.359598938992 dequeuing, Packet #1, out of, 4, with id, 22, from, Output_Res_0, to, User_1, tag, 108
-358.876999469496 dequeuing, Packet #2, out of, 4, with id, 13, from, Output_User_1, to, Res_0, tag, 108
-368.159598938992 
-368.159598938992 receive incoming, Packet #2, out of, 4, with id, 23, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-368.159598938992 break this packet into, 1
-368.159598938992 enqueing, Packet #2, out of, 4, with id, 23, from, Output_Res_0, to, User_1, tag, 108
-369.359598938992 dequeuing, Packet #2, out of, 4, with id, 23, from, Output_Res_0, to, User_1, tag, 108
-370.876999469496 dequeuing, Packet #4, out of, 4, with id, 15, from, Output_User_0, to, Res_0, tag, 22
-374.876999469496 dequeuing, Packet #3, out of, 4, with id, 14, from, Output_User_1, to, Res_0, tag, 108
-380.159598938992 
-380.159598938992 receive incoming, Packet #3, out of, 4, with id, 24, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-380.159598938992 break this packet into, 1
-380.159598938992 enqueing, Packet #3, out of, 4, with id, 24, from, Output_Res_0, to, User_1, tag, 108
-381.359598938992 dequeuing, Packet #3, out of, 4, with id, 24, from, Output_Res_0, to, User_1, tag, 108
-386.876999469496 dequeuing, Packet #4, out of, 4, with id, 15, from, Output_User_1, to, Res_0, tag, 22
-392.159598938992 
-392.159598938992 receive incoming, Packet #4, out of, 4, with id, 25, from, Output_Res_0, to, User_1, tag, 20, delay, 0.4
-392.159598938992 break this packet into, 1
-392.159598938992 enqueing, Packet #4, out of, 4, with id, 25, from, Output_Res_0, to, User_1, tag, 20
-392.559598938992 dequeuing, Packet #4, out of, 4, with id, 25, from, Output_Res_0, to, User_1, tag, 20
-396.159598938992 
-396.159598938992 receive incoming, Packet #1, out of, 1, with id, 26, from, Output_Res_0, to, User_0, tag, 22, delay, 0.0064
-396.159598938992 break this packet into, 1
-396.159598938992 enqueing, Packet #1, out of, 1, with id, 26, from, Output_Res_0, to, User_0, tag, 22
-396.165998938992 dequeuing, Packet #1, out of, 1, with id, 26, from, Output_Res_0, to, User_0, tag, 22
-396.22359893899204 
-396.22359893899204 receive incoming, Packet #1, out of, 4, with id, 27, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-396.22359893899204 break this packet into, 1
-396.22359893899204 enqueing, Packet #1, out of, 4, with id, 27, from, Output_Res_0, to, User_0, tag, 108
-397.42359893899203 dequeuing, Packet #1, out of, 4, with id, 27, from, Output_Res_0, to, User_0, tag, 108
-408.22359893899204 
-408.22359893899204 receive incoming, Packet #2, out of, 4, with id, 28, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-408.22359893899204 break this packet into, 1
-408.22359893899204 enqueing, Packet #2, out of, 4, with id, 28, from, Output_Res_0, to, User_0, tag, 108
-409.42359893899203 dequeuing, Packet #2, out of, 4, with id, 28, from, Output_Res_0, to, User_0, tag, 108
-409.469998938992 
-409.469998938992 receive incoming, Packet #1, out of, 4, with id, 16, from, Output_User_0, to, Res_0, tag, 108, delay, 12.0
-409.469998938992 break this packet into, 1
-409.469998938992 enqueing, Packet #1, out of, 4, with id, 16, from, Output_User_0, to, Res_0, tag, 108
-420.22359893899204 
-420.22359893899204 receive incoming, Packet #3, out of, 4, with id, 29, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-420.22359893899204 break this packet into, 1
-420.22359893899204 enqueing, Packet #3, out of, 4, with id, 29, from, Output_Res_0, to, User_0, tag, 108
-421.42359893899203 dequeuing, Packet #3, out of, 4, with id, 29, from, Output_Res_0, to, User_0, tag, 108
-421.469998938992 dequeuing, Packet #1, out of, 4, with id, 16, from, Output_User_0, to, Res_0, tag, 108
-421.469998938992 
-421.469998938992 receive incoming, Packet #2, out of, 4, with id, 17, from, Output_User_0, to, Res_0, tag, 108, delay, 12.0
-421.469998938992 break this packet into, 1
-421.469998938992 enqueing, Packet #2, out of, 4, with id, 17, from, Output_User_0, to, Res_0, tag, 108
-432.22359893899204 
-432.22359893899204 receive incoming, Packet #4, out of, 4, with id, 30, from, Output_Res_0, to, User_0, tag, 20, delay, 0.4
-432.22359893899204 break this packet into, 1
-432.22359893899204 enqueing, Packet #4, out of, 4, with id, 30, from, Output_Res_0, to, User_0, tag, 20
-432.623598938992 dequeuing, Packet #4, out of, 4, with id, 30, from, Output_Res_0, to, User_0, tag, 20
-433.469998938992 dequeuing, Packet #2, out of, 4, with id, 17, from, Output_User_0, to, Res_0, tag, 108
-433.469998938992 
-433.469998938992 receive incoming, Packet #3, out of, 4, with id, 18, from, Output_User_0, to, Res_0, tag, 108, delay, 12.0
-433.469998938992 break this packet into, 1
-433.469998938992 enqueing, Packet #3, out of, 4, with id, 18, from, Output_User_0, to, Res_0, tag, 108
-436.22359893899204 
-436.22359893899204 receive incoming, Packet #1, out of, 1, with id, 31, from, Output_Res_0, to, User_1, tag, 22, delay, 0.0064
-436.22359893899204 break this packet into, 1
-436.22359893899204 enqueing, Packet #1, out of, 1, with id, 31, from, Output_Res_0, to, User_1, tag, 22
-436.229998938992 dequeuing, Packet #1, out of, 1, with id, 31, from, Output_Res_0, to, User_1, tag, 22
-436.28759893899206 
-436.28759893899206 receive incoming, Packet #1, out of, 4, with id, 32, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-436.28759893899206 break this packet into, 1
-436.28759893899206 enqueing, Packet #1, out of, 4, with id, 32, from, Output_Res_0, to, User_1, tag, 108
-437.48759893899205 dequeuing, Packet #1, out of, 4, with id, 32, from, Output_Res_0, to, User_1, tag, 108
-444.66999893899197 
-444.66999893899197 receive incoming, Packet #4, out of, 4, with id, 19, from, Output_User_0, to, Res_0, tag, 21, delay, 0.0
-444.66999893899197 break this packet into, 1
-444.66999893899197 enqueing, Packet #4, out of, 4, with id, 19, from, Output_User_0, to, Res_0, tag, 21
-445.469998938992 dequeuing, Packet #3, out of, 4, with id, 18, from, Output_User_0, to, Res_0, tag, 108
-448.28759893899206 
-448.28759893899206 receive incoming, Packet #2, out of, 4, with id, 33, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-448.28759893899206 break this packet into, 1
-448.28759893899206 enqueing, Packet #2, out of, 4, with id, 33, from, Output_Res_0, to, User_1, tag, 108
-449.48759893899205 dequeuing, Packet #2, out of, 4, with id, 33, from, Output_Res_0, to, User_1, tag, 108
-449.533998938992 
-449.533998938992 receive incoming, Packet #1, out of, 4, with id, 16, from, Output_User_1, to, Res_0, tag, 108, delay, 0.0
-449.533998938992 break this packet into, 1
-449.533998938992 enqueing, Packet #1, out of, 4, with id, 16, from, Output_User_1, to, Res_0, tag, 108
-457.469998938992 dequeuing, Packet #4, out of, 4, with id, 19, from, Output_User_0, to, Res_0, tag, 21
-460.28759893899206 
-460.28759893899206 receive incoming, Packet #3, out of, 4, with id, 34, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-460.28759893899206 break this packet into, 1
-460.28759893899206 enqueing, Packet #3, out of, 4, with id, 34, from, Output_Res_0, to, User_1, tag, 108
-461.469998938992 dequeuing, Packet #1, out of, 4, with id, 16, from, Output_User_1, to, Res_0, tag, 108
-461.48759893899205 dequeuing, Packet #3, out of, 4, with id, 34, from, Output_Res_0, to, User_1, tag, 108
-461.533998938992 
-461.533998938992 receive incoming, Packet #2, out of, 4, with id, 17, from, Output_User_1, to, Res_0, tag, 108, delay, 12.0
-461.533998938992 break this packet into, 1
-461.533998938992 enqueing, Packet #2, out of, 4, with id, 17, from, Output_User_1, to, Res_0, tag, 108
-472.28759893899206 
-472.28759893899206 receive incoming, Packet #4, out of, 4, with id, 35, from, Output_Res_0, to, User_1, tag, 20, delay, 0.4
-472.28759893899206 break this packet into, 1
-472.28759893899206 enqueing, Packet #4, out of, 4, with id, 35, from, Output_Res_0, to, User_1, tag, 20
-472.68759893899204 dequeuing, Packet #4, out of, 4, with id, 35, from, Output_Res_0, to, User_1, tag, 20
-473.533998938992 dequeuing, Packet #2, out of, 4, with id, 17, from, Output_User_1, to, Res_0, tag, 108
-473.533998938992 
-473.533998938992 receive incoming, Packet #3, out of, 4, with id, 18, from, Output_User_1, to, Res_0, tag, 108, delay, 12.0
-473.533998938992 break this packet into, 1
-473.533998938992 enqueing, Packet #3, out of, 4, with id, 18, from, Output_User_1, to, Res_0, tag, 108
-476.28759893899206 
-476.28759893899206 receive incoming, Packet #1, out of, 4, with id, 36, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-476.28759893899206 break this packet into, 1
-476.28759893899206 enqueing, Packet #1, out of, 4, with id, 36, from, Output_Res_0, to, User_0, tag, 108
-477.48759893899205 dequeuing, Packet #1, out of, 4, with id, 36, from, Output_Res_0, to, User_0, tag, 108
-484.733998938992 
-484.733998938992 receive incoming, Packet #4, out of, 4, with id, 19, from, Output_User_1, to, Res_0, tag, 21, delay, 0.0
-484.733998938992 break this packet into, 1
-484.733998938992 enqueing, Packet #4, out of, 4, with id, 19, from, Output_User_1, to, Res_0, tag, 21
-485.533998938992 dequeuing, Packet #3, out of, 4, with id, 18, from, Output_User_1, to, Res_0, tag, 108
-488.28759893899206 
-488.28759893899206 receive incoming, Packet #2, out of, 4, with id, 37, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-488.28759893899206 break this packet into, 1
-488.28759893899206 enqueing, Packet #2, out of, 4, with id, 37, from, Output_Res_0, to, User_0, tag, 108
-489.48759893899205 dequeuing, Packet #2, out of, 4, with id, 37, from, Output_Res_0, to, User_0, tag, 108
-497.533998938992 dequeuing, Packet #4, out of, 4, with id, 19, from, Output_User_1, to, Res_0, tag, 21
-500.28759893899206 
-500.28759893899206 receive incoming, Packet #3, out of, 4, with id, 38, from, Output_Res_0, to, User_0, tag, 108, delay, 1.2
-500.28759893899206 break this packet into, 1
-500.28759893899206 enqueing, Packet #3, out of, 4, with id, 38, from, Output_Res_0, to, User_0, tag, 108
-501.48759893899205 dequeuing, Packet #3, out of, 4, with id, 38, from, Output_Res_0, to, User_0, tag, 108
-512.287598938992 
-512.287598938992 receive incoming, Packet #4, out of, 4, with id, 39, from, Output_Res_0, to, User_0, tag, 20, delay, 0.4
-512.287598938992 break this packet into, 1
-512.287598938992 enqueing, Packet #4, out of, 4, with id, 39, from, Output_Res_0, to, User_0, tag, 20
-512.687598938992 dequeuing, Packet #4, out of, 4, with id, 39, from, Output_Res_0, to, User_0, tag, 20
-516.287598938992 
-516.287598938992 receive incoming, Packet #1, out of, 4, with id, 40, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-516.287598938992 break this packet into, 1
-516.287598938992 enqueing, Packet #1, out of, 4, with id, 40, from, Output_Res_0, to, User_1, tag, 108
-517.487598938992 dequeuing, Packet #1, out of, 4, with id, 40, from, Output_Res_0, to, User_1, tag, 108
-528.287598938992 
-528.287598938992 receive incoming, Packet #2, out of, 4, with id, 41, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-528.287598938992 break this packet into, 1
-528.287598938992 enqueing, Packet #2, out of, 4, with id, 41, from, Output_Res_0, to, User_1, tag, 108
-529.487598938992 dequeuing, Packet #2, out of, 4, with id, 41, from, Output_Res_0, to, User_1, tag, 108
-529.927598938992 
-529.927598938992 receive incoming, Ping information for User_0
+125.50259946949603 enqueing, Packet #4, out of, 4, with id, 3, from, Output_Res_1, to, User_0, tag, 20
+125.90259946949604 dequeuing, Packet #4, out of, 4, with id, 3, from, Output_Res_1, to, User_0, tag, 20
+129.50259946949603 
+129.50259946949603 receive incoming, Packet #1, out of, 1, with id, 4, from, Output_Res_1, to, User_0, tag, 22, delay, 0.0064
+129.50259946949603 break this packet into, 1
+129.50259946949603 enqueing, Packet #1, out of, 1, with id, 4, from, Output_Res_1, to, User_0, tag, 22
+129.50899946949605 dequeuing, Packet #1, out of, 1, with id, 4, from, Output_Res_1, to, User_0, tag, 22
+129.56659946949603 
+129.56659946949603 receive incoming, Packet #1, out of, 4, with id, 5, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+129.56659946949603 break this packet into, 1
+129.56659946949603 enqueing, Packet #1, out of, 4, with id, 5, from, Output_Res_1, to, User_0, tag, 108
+130.76659946949601 dequeuing, Packet #1, out of, 4, with id, 5, from, Output_Res_1, to, User_0, tag, 108
+141.56659946949603 
+141.56659946949603 receive incoming, Packet #2, out of, 4, with id, 6, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+141.56659946949603 break this packet into, 1
+141.56659946949603 enqueing, Packet #2, out of, 4, with id, 6, from, Output_Res_1, to, User_0, tag, 108
+142.76659946949601 dequeuing, Packet #2, out of, 4, with id, 6, from, Output_Res_1, to, User_0, tag, 108
+153.56659946949603 
+153.56659946949603 receive incoming, Packet #3, out of, 4, with id, 7, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+153.56659946949603 break this packet into, 1
+153.56659946949603 enqueing, Packet #3, out of, 4, with id, 7, from, Output_Res_1, to, User_0, tag, 108
+154.76659946949601 dequeuing, Packet #3, out of, 4, with id, 7, from, Output_Res_1, to, User_0, tag, 108
+155.942599469496 
+155.942599469496 receive incoming, Packet #1, out of, 4, with id, 8, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+155.942599469496 break this packet into, 1
+155.942599469496 enqueing, Packet #1, out of, 4, with id, 8, from, Output_User_0, to, Res_1, tag, 108
+165.56659946949603 
+165.56659946949603 receive incoming, Packet #4, out of, 4, with id, 8, from, Output_Res_1, to, User_0, tag, 20, delay, 0.4
+165.56659946949603 break this packet into, 1
+165.56659946949603 enqueing, Packet #4, out of, 4, with id, 8, from, Output_Res_1, to, User_0, tag, 20
+165.96659946949603 dequeuing, Packet #4, out of, 4, with id, 8, from, Output_Res_1, to, User_0, tag, 20
+167.942599469496 dequeuing, Packet #1, out of, 4, with id, 8, from, Output_User_0, to, Res_1, tag, 108
+167.942599469496 
+167.942599469496 receive incoming, Packet #2, out of, 4, with id, 9, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+167.942599469496 break this packet into, 1
+167.942599469496 enqueing, Packet #2, out of, 4, with id, 9, from, Output_User_0, to, Res_1, tag, 108
+179.942599469496 dequeuing, Packet #2, out of, 4, with id, 9, from, Output_User_0, to, Res_1, tag, 108
+179.942599469496 
+179.942599469496 receive incoming, Packet #3, out of, 4, with id, 10, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+179.942599469496 break this packet into, 1
+179.942599469496 enqueing, Packet #3, out of, 4, with id, 10, from, Output_User_0, to, Res_1, tag, 108
+191.14259946949602 
+191.14259946949602 receive incoming, Packet #4, out of, 4, with id, 11, from, Output_User_0, to, Res_1, tag, 21, delay, 0.0
+191.14259946949602 break this packet into, 1
+191.14259946949602 enqueing, Packet #4, out of, 4, with id, 11, from, Output_User_0, to, Res_1, tag, 21
+191.942599469496 dequeuing, Packet #3, out of, 4, with id, 10, from, Output_User_0, to, Res_1, tag, 108
+195.942599469496 
+195.942599469496 receive incoming, Packet #1, out of, 4, with id, 12, from, Output_User_0, to, Res_1, tag, 108, delay, 0.0
+195.942599469496 break this packet into, 1
+195.942599469496 enqueing, Packet #1, out of, 4, with id, 12, from, Output_User_0, to, Res_1, tag, 108
+203.942599469496 dequeuing, Packet #4, out of, 4, with id, 11, from, Output_User_0, to, Res_1, tag, 21
+207.942599469496 dequeuing, Packet #1, out of, 4, with id, 12, from, Output_User_0, to, Res_1, tag, 108
+207.942599469496 
+207.942599469496 receive incoming, Packet #2, out of, 4, with id, 13, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+207.942599469496 break this packet into, 1
+207.942599469496 enqueing, Packet #2, out of, 4, with id, 13, from, Output_User_0, to, Res_1, tag, 108
+219.942599469496 dequeuing, Packet #2, out of, 4, with id, 13, from, Output_User_0, to, Res_1, tag, 108
+219.942599469496 
+219.942599469496 receive incoming, Packet #3, out of, 4, with id, 14, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+219.942599469496 break this packet into, 1
+219.942599469496 enqueing, Packet #3, out of, 4, with id, 14, from, Output_User_0, to, Res_1, tag, 108
+229.225198938992 
+229.225198938992 receive incoming, Packet #1, out of, 4, with id, 9, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+229.225198938992 break this packet into, 1
+229.225198938992 enqueing, Packet #1, out of, 4, with id, 9, from, Output_Res_1, to, User_0, tag, 108
+230.425198938992 dequeuing, Packet #1, out of, 4, with id, 9, from, Output_Res_1, to, User_0, tag, 108
+231.14259946949602 
+231.14259946949602 receive incoming, Packet #4, out of, 4, with id, 15, from, Output_User_0, to, Res_1, tag, 22, delay, 0.0
+231.14259946949602 break this packet into, 1
+231.14259946949602 enqueing, Packet #4, out of, 4, with id, 15, from, Output_User_0, to, Res_1, tag, 22
+231.942599469496 dequeuing, Packet #3, out of, 4, with id, 14, from, Output_User_0, to, Res_1, tag, 108
+241.225198938992 
+241.225198938992 receive incoming, Packet #2, out of, 4, with id, 10, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+241.225198938992 break this packet into, 1
+241.225198938992 enqueing, Packet #2, out of, 4, with id, 10, from, Output_Res_1, to, User_0, tag, 108
+242.425198938992 dequeuing, Packet #2, out of, 4, with id, 10, from, Output_Res_1, to, User_0, tag, 108
+243.942599469496 dequeuing, Packet #4, out of, 4, with id, 15, from, Output_User_0, to, Res_1, tag, 22
+253.225198938992 
+253.225198938992 receive incoming, Packet #3, out of, 4, with id, 11, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+253.225198938992 break this packet into, 1
+253.225198938992 enqueing, Packet #3, out of, 4, with id, 11, from, Output_Res_1, to, User_0, tag, 108
+254.425198938992 dequeuing, Packet #3, out of, 4, with id, 11, from, Output_Res_1, to, User_0, tag, 108
+265.225198938992 
+265.225198938992 receive incoming, Packet #4, out of, 4, with id, 12, from, Output_Res_1, to, User_0, tag, 20, delay, 0.4
+265.225198938992 break this packet into, 1
+265.225198938992 enqueing, Packet #4, out of, 4, with id, 12, from, Output_Res_1, to, User_0, tag, 20
+265.62519893899196 dequeuing, Packet #4, out of, 4, with id, 12, from, Output_Res_1, to, User_0, tag, 20
+269.225198938992 
+269.225198938992 receive incoming, Packet #1, out of, 1, with id, 13, from, Output_Res_1, to, User_0, tag, 22, delay, 0.0064
+269.225198938992 break this packet into, 1
+269.225198938992 enqueing, Packet #1, out of, 1, with id, 13, from, Output_Res_1, to, User_0, tag, 22
+269.23159893899197 dequeuing, Packet #1, out of, 1, with id, 13, from, Output_Res_1, to, User_0, tag, 22
+269.289198938992 
+269.289198938992 receive incoming, Packet #1, out of, 4, with id, 14, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+269.289198938992 break this packet into, 1
+269.289198938992 enqueing, Packet #1, out of, 4, with id, 14, from, Output_Res_1, to, User_0, tag, 108
+270.489198938992 dequeuing, Packet #1, out of, 4, with id, 14, from, Output_Res_1, to, User_0, tag, 108
+281.289198938992 
+281.289198938992 receive incoming, Packet #2, out of, 4, with id, 15, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+281.289198938992 break this packet into, 1
+281.289198938992 enqueing, Packet #2, out of, 4, with id, 15, from, Output_Res_1, to, User_0, tag, 108
+282.489198938992 dequeuing, Packet #2, out of, 4, with id, 15, from, Output_Res_1, to, User_0, tag, 108
+293.289198938992 
+293.289198938992 receive incoming, Packet #3, out of, 4, with id, 16, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+293.289198938992 break this packet into, 1
+293.289198938992 enqueing, Packet #3, out of, 4, with id, 16, from, Output_Res_1, to, User_0, tag, 108
+294.489198938992 dequeuing, Packet #3, out of, 4, with id, 16, from, Output_Res_1, to, User_0, tag, 108
+295.665198938992 
+295.665198938992 receive incoming, Packet #1, out of, 4, with id, 16, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+295.665198938992 break this packet into, 1
+295.665198938992 enqueing, Packet #1, out of, 4, with id, 16, from, Output_User_0, to, Res_1, tag, 108
+305.289198938992 
+305.289198938992 receive incoming, Packet #4, out of, 4, with id, 17, from, Output_Res_1, to, User_0, tag, 20, delay, 0.4
+305.289198938992 break this packet into, 1
+305.289198938992 enqueing, Packet #4, out of, 4, with id, 17, from, Output_Res_1, to, User_0, tag, 20
+305.689198938992 dequeuing, Packet #4, out of, 4, with id, 17, from, Output_Res_1, to, User_0, tag, 20
+307.665198938992 dequeuing, Packet #1, out of, 4, with id, 16, from, Output_User_0, to, Res_1, tag, 108
+307.665198938992 
+307.665198938992 receive incoming, Packet #2, out of, 4, with id, 17, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+307.665198938992 break this packet into, 1
+307.665198938992 enqueing, Packet #2, out of, 4, with id, 17, from, Output_User_0, to, Res_1, tag, 108
+319.665198938992 dequeuing, Packet #2, out of, 4, with id, 17, from, Output_User_0, to, Res_1, tag, 108
+319.665198938992 
+319.665198938992 receive incoming, Packet #3, out of, 4, with id, 18, from, Output_User_0, to, Res_1, tag, 108, delay, 12.0
+319.665198938992 break this packet into, 1
+319.665198938992 enqueing, Packet #3, out of, 4, with id, 18, from, Output_User_0, to, Res_1, tag, 108
+330.86519893899197 
+330.86519893899197 receive incoming, Packet #4, out of, 4, with id, 19, from, Output_User_0, to, Res_1, tag, 21, delay, 0.0
+330.86519893899197 break this packet into, 1
+330.86519893899197 enqueing, Packet #4, out of, 4, with id, 19, from, Output_User_0, to, Res_1, tag, 21
+331.665198938992 dequeuing, Packet #3, out of, 4, with id, 18, from, Output_User_0, to, Res_1, tag, 108
+343.665198938992 dequeuing, Packet #4, out of, 4, with id, 19, from, Output_User_0, to, Res_1, tag, 21
+368.947798408488 
+368.947798408488 receive incoming, Packet #1, out of, 4, with id, 18, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+368.947798408488 break this packet into, 1
+368.947798408488 enqueing, Packet #1, out of, 4, with id, 18, from, Output_Res_1, to, User_0, tag, 108
+370.147798408488 dequeuing, Packet #1, out of, 4, with id, 18, from, Output_Res_1, to, User_0, tag, 108
+380.947798408488 
+380.947798408488 receive incoming, Packet #2, out of, 4, with id, 19, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+380.947798408488 break this packet into, 1
+380.947798408488 enqueing, Packet #2, out of, 4, with id, 19, from, Output_Res_1, to, User_0, tag, 108
+382.147798408488 dequeuing, Packet #2, out of, 4, with id, 19, from, Output_Res_1, to, User_0, tag, 108
+392.947798408488 
+392.947798408488 receive incoming, Packet #3, out of, 4, with id, 20, from, Output_Res_1, to, User_0, tag, 108, delay, 1.2
+392.947798408488 break this packet into, 1
+392.947798408488 enqueing, Packet #3, out of, 4, with id, 20, from, Output_Res_1, to, User_0, tag, 108
+394.147798408488 dequeuing, Packet #3, out of, 4, with id, 20, from, Output_Res_1, to, User_0, tag, 108
+404.947798408488 
+404.947798408488 receive incoming, Packet #4, out of, 4, with id, 21, from, Output_Res_1, to, User_0, tag, 20, delay, 0.4
+404.947798408488 break this packet into, 1
+404.947798408488 enqueing, Packet #4, out of, 4, with id, 21, from, Output_Res_1, to, User_0, tag, 20
+405.34779840848796 dequeuing, Packet #4, out of, 4, with id, 21, from, Output_Res_1, to, User_0, tag, 20
+422.5877984084879 
+422.5877984084879 receive incoming, Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276            N/A        1000,000
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878            N/A        1000,000
 
 Round Trip Time : 0,420 seconds
 Number of Hops  : 1
 Bottleneck Bandwidth : 1000.0 bits/s, delay, 4.0
-529.927598938992 break this packet into, 1
-529.927598938992 enqueing, Ping information for User_0
+422.5877984084879 break this packet into, 1
+422.5877984084879 enqueing, Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276            N/A        1000,000
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878            N/A        1000,000
 
 Round Trip Time : 0,420 seconds
 Number of Hops  : 1
 Bottleneck Bandwidth : 1000.0 bits/s
-533.927598938992 dequeuing, Ping information for User_0
+426.5877984084879 dequeuing, Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276        533,9276        1000,000
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878        426,5878        1000,000
 
 Round Trip Time : 0,420 seconds
 Number of Hops  : 1
 Bottleneck Bandwidth : 1000.0 bits/s
-540.287598938992 
-540.287598938992 receive incoming, Packet #3, out of, 4, with id, 42, from, Output_Res_0, to, User_1, tag, 108, delay, 1.2
-540.287598938992 break this packet into, 1
-540.287598938992 enqueing, Packet #3, out of, 4, with id, 42, from, Output_Res_0, to, User_1, tag, 108
-541.487598938992 dequeuing, Packet #3, out of, 4, with id, 42, from, Output_Res_0, to, User_1, tag, 108
-552.287598938992 
-552.287598938992 receive incoming, Packet #4, out of, 4, with id, 43, from, Output_Res_0, to, User_1, tag, 20, delay, 0.4
-552.287598938992 break this packet into, 1
-552.287598938992 enqueing, Packet #4, out of, 4, with id, 43, from, Output_Res_0, to, User_1, tag, 20
-552.687598938992 dequeuing, Packet #4, out of, 4, with id, 43, from, Output_Res_0, to, User_1, tag, 20
-556.287598938992 
-556.287598938992 receive incoming, Ping information for User_0
+430.6077984084879 
+430.6077984084879 receive incoming, Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276        533,9276        1000,000
-Res_0		533,9376        556,2776        1000,000
-router2		556,2876            N/A        10000,000
-
-Round Trip Time : 26,780 seconds
-Number of Hops  : 2
-Bottleneck Bandwidth : 1000.0 bits/s, delay, 0.4
-556.287598938992 break this packet into, 1
-556.287598938992 enqueing, Ping information for User_0
-Entity Name	Entry Time	Exit Time	 Bandwidth
-----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276        533,9276        1000,000
-Res_0		533,9376        556,2776        1000,000
-router2		556,2876            N/A        10000,000
-
-Round Trip Time : 26,780 seconds
-Number of Hops  : 2
-Bottleneck Bandwidth : 1000.0 bits/s
-556.687598938992 dequeuing, Ping information for User_0
-Entity Name	Entry Time	Exit Time	 Bandwidth
-----------------------------------------------------------
-User_0		525,5076        529,5076        1000,000
-router1		529,5176        529,9176        10000,000
-router2		529,9276        533,9276        1000,000
-Res_0		533,9376        556,2776        1000,000
-router2		556,2876        556,6876        10000,000
-
-Round Trip Time : 26,780 seconds
-Number of Hops  : 2
-Bottleneck Bandwidth : 1000.0 bits/s
-569.927598938992 
-569.927598938992 receive incoming, Ping information for User_1
-Entity Name	Entry Time	Exit Time	 Bandwidth
-----------------------------------------------------------
-User_1		565,5076        569,5076        1000,000
-router1		569,5176        569,9176        10000,000
-router2		569,9276            N/A        1000,000
-
-Round Trip Time : 0,420 seconds
-Number of Hops  : 1
-Bottleneck Bandwidth : 1000.0 bits/s, delay, 4.0
-569.927598938992 break this packet into, 1
-569.927598938992 enqueing, Ping information for User_1
-Entity Name	Entry Time	Exit Time	 Bandwidth
-----------------------------------------------------------
-User_1		565,5076        569,5076        1000,000
-router1		569,5176        569,9176        10000,000
-router2		569,9276            N/A        1000,000
-
-Round Trip Time : 0,420 seconds
-Number of Hops  : 1
-Bottleneck Bandwidth : 1000.0 bits/s
-573.927598938992 dequeuing, Ping information for User_1
-Entity Name	Entry Time	Exit Time	 Bandwidth
-----------------------------------------------------------
-User_1		565,5076        569,5076        1000,000
-router1		569,5176        569,9176        10000,000
-router2		569,9276        573,9276        1000,000
-
-Round Trip Time : 0,420 seconds
-Number of Hops  : 1
-Bottleneck Bandwidth : 1000.0 bits/s
-577.947598938992 
-577.947598938992 receive incoming, Ping information for User_1
-Entity Name	Entry Time	Exit Time	 Bandwidth
-----------------------------------------------------------
-User_1		565,5076        569,5076        1000,000
-router1		569,5176        569,9176        10000,000
-router2		569,9276        573,9276        1000,000
-Res_0		573,9376        577,9376        1000,000
-router2		577,9476            N/A        10000,000
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878        426,5878        1000,000
+Res_1		426,5978        430,5978        1000,000
+router2		430,6078            N/A        10000,000
 
 Round Trip Time : 8,440 seconds
 Number of Hops  : 2
 Bottleneck Bandwidth : 1000.0 bits/s, delay, 0.4
-577.947598938992 break this packet into, 1
-577.947598938992 enqueing, Ping information for User_1
+430.6077984084879 break this packet into, 1
+430.6077984084879 enqueing, Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_1		565,5076        569,5076        1000,000
-router1		569,5176        569,9176        10000,000
-router2		569,9276        573,9276        1000,000
-Res_0		573,9376        577,9376        1000,000
-router2		577,9476            N/A        10000,000
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878        426,5878        1000,000
+Res_1		426,5978        430,5978        1000,000
+router2		430,6078            N/A        10000,000
 
 Round Trip Time : 8,440 seconds
 Number of Hops  : 2
 Bottleneck Bandwidth : 1000.0 bits/s
-578.347598938992 dequeuing, Ping information for User_1
+431.0077984084879 dequeuing, Ping information for User_0
 Entity Name	Entry Time	Exit Time	 Bandwidth
 ----------------------------------------------------------
-User_1		565,5076        569,5076        1000,000
-router1		569,5176        569,9176        10000,000
-router2		569,9276        573,9276        1000,000
-Res_0		573,9376        577,9376        1000,000
-router2		577,9476        578,3476        10000,000
+User_0		418,1678        422,1678        1000,000
+router1		422,1778        422,5778        10000,000
+router2		422,5878        426,5878        1000,000
+Res_1		426,5978        430,5978        1000,000
+router2		430,6078        431,0078        10000,000
 
 Round Trip Time : 8,440 seconds
 Number of Hops  : 2
 Bottleneck Bandwidth : 1000.0 bits/s
-582.3675989389919 receives, END_OF_SIMULATION, signal, from, GridInformationService
+435.02779840848785 receives, END_OF_SIMULATION, signal, from, GridInformationService

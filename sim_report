@@ -6,17 +6,17 @@
 
 Version: SimJava 2.0
 
-Simulation date:         22 avril 2025
-Simulation start time:   19:31:04 WAT
-Simulation end time:     19:31:04 WAT
+Simulation date:         25 avril 2025
+Simulation start time:   00:32:52 WAT
+Simulation end time:     00:32:52 WAT
 
 ############################################################
 #            Overall simulation run information            #
 ############################################################
 
-Total simulated time:    682.3675989389919
+Total simulated time:    148.29879999999997
 Total transient time:    0.0
-Total steady state time: 682.3675989389919
+Total steady state time: 148.29879999999997
 Transient condition:     None
 Termination condition:   None
 Output analysis method:  None
