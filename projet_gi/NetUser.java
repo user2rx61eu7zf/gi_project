@@ -1,6 +1,8 @@
 package projet_gi;
 
 import java.util.*;
+import projet_gi.MyGridRessource;
+import eduni.simjava.Sim_event;
 import gridsim.*;
 import gridsim.net.*;
 import gridsim.util.SimReport;
@@ -42,9 +44,10 @@ class NetUser extends GridSim {
     }
 
     public void body() {
-        super.gridSimHold(3.0);
+        super.gridSimHold(10.0);
         LinkedList resList = super.getGridResourceList();
-
+        // System.out.println("AZLOAKOPDIAJDIQHD");
+        System.out.println(resList);
         int totalResource = resList.size();
         int[] resourceID = new int[totalResource];
         String[] resourceName = new String[totalResource];
@@ -56,36 +59,54 @@ class NetUser extends GridSim {
 
         // Submit Gridlets
 
-        Gridlet gl;
+        MyGridlet gl;
 
         for (int i = 0; i < list_.size(); i++) {
+            if (totalResource == 0) {
+                write(name_ + ": Aucune ressource disponible !");
+                break;
+            }
+            // write("il ya des ressource " + totalResource);
             int index = i % totalResource;
             if (index >= totalResource)
                 index = 0;
-            gl = (Gridlet) list_.get(i);
+            gl = (MyGridlet) list_.get(i);
             write(name_ + " sending Gridlet #" + gl.getGridletID() + " to " + resourceName[index]);
+            System.out.println(Arrays.toString(gl.getLigneA()));
+            System.out.println(Arrays.toString(gl.getColonneB()));
+            // super.gridletSubmit(gl, resourceID[index]);
 
-            // Envoi avec les mêmes paramètres pour tous les Gridlets
-            super.gridletSubmit(gl, resourceID[index], 0.0, true);
+            super.send(resourceID[0], GridSimTags.SCHEDULE_NOW, MyGridRessource.MY_CUSTOM_GRIDLET_TAG, // <- Tag
+                                                                                                       // personnalisé
+                    gl);
 
         }
 
         // Receive results
         super.gridSimHold(5);
         for (int i = 0; i < list_.size(); i++) {
-            gl = (Gridlet) super.receiveEventObject();
-            receiveList_.add(gl);
-            write(name_ + " received Gridlet #" + gl.getGridletID() + " at " + GridSim.clock());
+            Sim_event ev = new Sim_event();
+            sim_get_next(ev);
+            if (ev.get_tag() == GridSimTags.GRIDLET_RETURN) {
+                gl = (MyGridlet) ev.get_data();
+                receiveList_.add(gl);
+                write(name_ + " received Gridlet #" + gl.getGridletID() + " at " + GridSim.clock());
+                System.out.println(gl.getResult());
+
+            } else {
+                write(name_ + " : Événement inattendu avec tag = " + ev.get_tag());
+            }
         }
 
-        // Ping
-        for (int i = 0; i < resourceID.length; i++) {
-            InfoPacket pkt = super.pingBlockingCall(resourceID[i], 500);
-            write("\n--- " + name_ + " ---");
-            write(pkt.toString());
-            write("--- " + name_ + " ---\n");
-        }
-
+        /*
+         * Ping
+         * for (int i = 0; i < resourceID.length; i++) {
+         * InfoPacket pkt = super.pingBlockingCall(resourceID[i], 500);
+         * write("\n--- " + name_ + " ---");
+         * write(pkt.toString());
+         * write("--- " + name_ + " ---\n");
+         * }
+         */
         shutdownUserEntity();
         terminateIOEntities();
 
@@ -102,8 +123,6 @@ class NetUser extends GridSim {
 
     private void createGridlets(int userID) {
 
-        ;
-
         for (int i = 0; i < matA.length; i++) {
             for (int j = 0; j < matB[0].length; j++) {
                 int[] ligne = matA[i];
@@ -113,7 +132,7 @@ class NetUser extends GridSim {
                 }
 
                 int id = Integer.parseInt(Integer.toString(i + 1) + Integer.toString(j + 1));
-                long length = j + (j - 1);
+                long length = 2 * ligne.length - 1; // 2 * nombre de colonnes de matA - 1
                 long dataInput = (ligne.length + colonne.length) * Integer.BYTES;
                 long dataOutput = 1;
 
@@ -151,4 +170,5 @@ class NetUser extends GridSim {
             report_.write(msg);
         }
     }
+
 }

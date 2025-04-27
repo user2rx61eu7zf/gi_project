@@ -5,20 +5,27 @@ import gridsim.net.*;
 import java.util.*;
 
 public class NetEx02 {
+    private static GridletList glList;
+
+    private static ArrayList<MyGridRessource> ressources = new ArrayList<>();
+
+    public static ArrayList<MyGridRessource> getRessources() {
+        return ressources;
+    }
 
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
-
+        glList = new GridletList();
         int[] dims = getMatriceDim(scanner);
 
         int[][] mat1 = genrateRandMatrice(dims[0], dims[1]);
         int[][] mat2 = genrateRandMatrice(dims[1], dims[2]);
 
-        System.out.println("Matrice 1 :");
+        System.out.println("\nMatrice 1 :\n");
         printMatrice(mat1);
 
-        System.out.println("Matrice 2 :");
+        System.out.println("\nMatrice 2 :\n");
         printMatrice(mat2);
 
         scanner.close();
@@ -36,7 +43,7 @@ public class NetEx02 {
             boolean trace_flag = false;
 
             // Initialize the GridSim package
-            System.out.println("Initializing GridSim package");
+            // System.out.println("Initializing GridSim package");
             GridSim.init(num_user, calendar, trace_flag);
 
             // Second step: Creates one or more GridResource entities
@@ -48,14 +55,20 @@ public class NetEx02 {
 
             // more resources can be created by
             // setting totalResource to an appropriate value
-            int totalResource = 2;
-            ArrayList resList = new ArrayList(totalResource);
-            for (i = 0; i < totalResource; i++) {
-                GridResource res = createGridResource("Res_" + i, baud_rate,
-                        propDelay, mtu);
+            int totalResource = 1;
+            ArrayList<MyGridRessource> resList = new ArrayList<>(totalResource);
 
-                // add a resource into a list
-                resList.add(res);
+            for (i = 0; i < totalResource; i++) {
+                MyGridRessource res = createGridResource("Res_" + i, baud_rate, propDelay, mtu);
+
+                if (res != null) {
+                    resList.add(res);
+                    ressources.add(res);
+                    System.err.println(" création de Res_" + i);
+
+                } else {
+                    System.err.println("Échec de la création de Res_" + i);
+                }
             }
 
             //////////////////////////////////////////
@@ -65,7 +78,7 @@ public class NetEx02 {
             int totalGridlet = mat1.length * mat2[0].length;
 
             // create users
-            ArrayList userList = new ArrayList(num_user);
+            ArrayList<NetUser> userList = new ArrayList<>(num_user);
             for (i = 0; i < num_user; i++) {
                 // if trace_flag is set to "true", then this experiment will
                 // create User_i.csv where i = 0 ... (num_user-1)
@@ -128,14 +141,16 @@ public class NetEx02 {
             // Final step: Prints the Gridlets when simulation is over
 
             // also prints the routing table
-            r1.printRoutingTable();
-            r2.printRoutingTable();
+            // r1.printRoutingTable();
+            // r2.printRoutingTable();
 
-            GridletList glList = null;
             for (i = 0; i < userList.size(); i++) {
                 obj = (NetUser) userList.get(i);
                 glList = obj.getGridletList();
                 printGridletList(glList, obj.get_name(), false);
+                // System.out.println(glList);
+                // System.out.println("ICI");// m3amra avec les bon gridlet
+
             }
 
             System.out.println("\nFinish network example ...");
@@ -159,11 +174,11 @@ public class NetEx02 {
      * @param MTU       Maximum Transmission Unit
      * @return a GridResource object
      */
-    private static GridResource createGridResource(String name,
+    private static MyGridRessource createGridResource(String name,
             double baud_rate, double delay, int MTU) {
         System.out.println();
-        System.out.println("Starting to create one Grid resource with " +
-                "3 Machines");
+        // System.out.println("Starting to create one Grid resource with " +"3
+        // Machines");
 
         // Here are the steps needed to create a Grid resource:
         // 1. We need to create an object of MachineList to store one or more
@@ -216,20 +231,23 @@ public class NetEx02 {
 
         // incorporates holidays. However, no holidays are set in this example
         LinkedList Holidays = new LinkedList();
-        GridResource gridRes = null;
+        MyGridRessource gridRes = null;
         try {
             // creates a GridResource with a link
-            gridRes = new GridResource(name,
+            gridRes = new MyGridRessource(name,
                     new SimpleLink(name + "_link", baud_rate, delay, MTU),
                     seed, resConfig, peakLoad, offPeakLoad, holidayLoad,
                     Weekends, Holidays);
+
         } catch (Exception e) {
             e.printStackTrace();
+
         }
 
-        System.out.println("Finally, creates one Grid resource (name: " + name +
+        System.out.println(" Une Ressource Cree (name: " + name +
                 " - id: " + gridRes.get_id() + ")");
-        System.out.println();
+        // System.out.println(gridRes);
+        // gridRes.hallo();
 
         return gridRes;
     }
@@ -242,35 +260,35 @@ public class NetEx02 {
         int size = list.size();
         Gridlet gridlet = null;
 
-        String indent = "    ";
-        System.out.println();
-        System.out.println("============= OUTPUT for " + name + " ==========");
-        System.out.println("Gridlet ID" + indent + "STATUS" + indent +
-                "Resource ID" + indent + "Cost");
+        // String indent = " ";
+        // System.out.println();
+        // System.out.println("============= OUTPUT for " + name + " ==========");
+        // System.out.println("Gridlet ID" + indent + "STATUS" + indent +
+        // "Resource ID" + indent + "Cost");
 
         // a loop to print the overall result
         int i = 0;
         for (i = 0; i < size; i++) {
             gridlet = (Gridlet) list.get(i);
-            System.out.print(indent + gridlet.getGridletID() + indent
-                    + indent);
+            // System.out.print(indent + gridlet.getGridletID() + indent
+            // + indent);
 
-            System.out.print(gridlet.getGridletStatusString());
+            // System.out.print(gridlet.getGridletStatusString());
 
-            System.out.println(indent + indent + gridlet.getResourceID() +
-                    indent + indent + gridlet.getProcessingCost());
+            // System.out.println(indent + indent + gridlet.getResourceID() +
+            // indent + indent + gridlet.getProcessingCost());
         }
 
         if (detail == true) {
             // a loop to print each Gridlet's history
             for (i = 0; i < size; i++) {
-                gridlet = (Gridlet) list.get(i);
+                // gridlet = (Gridlet) list.get(i);
                 System.out.println(gridlet.getGridletHistory());
 
-                System.out.print("Gridlet #" + gridlet.getGridletID());
-                System.out.println(", length = " + gridlet.getGridletLength()
-                        + ", finished so far = " +
-                        gridlet.getGridletFinishedSoFar());
+                // System.out.print("Gridlet #" + gridlet.getGridletID());
+                // System.out.println(", length = " + gridlet.getGridletLength()
+                // + ", finished so far = " +
+                // gridlet.getGridletFinishedSoFar());
                 System.out.println("======================================\n");
             }
         }
