@@ -55,7 +55,7 @@ public class NetEx02 {
 
             // more resources can be created by
             // setting totalResource to an appropriate value
-            int totalResource = 1;
+            int totalResource = 2;
             ArrayList<MyGridRessource> resList = new ArrayList<>(totalResource);
 
             for (i = 0; i < totalResource; i++) {
@@ -64,7 +64,7 @@ public class NetEx02 {
                 if (res != null) {
                     resList.add(res);
                     ressources.add(res);
-                    System.err.println(" création de Res_" + i);
+                    System.err.println(" création de Res_" + i + " : " + res.get_id());
 
                 } else {
                     System.err.println("Échec de la création de Res_" + i);
@@ -244,8 +244,8 @@ public class NetEx02 {
 
         }
 
-        System.out.println(" Une Ressource Cree (name: " + name +
-                " - id: " + gridRes.get_id() + ")");
+        // System.out.println(" Une Ressource Cree (name: " + name +
+        // " - id: " + gridRes.get_id() + ")");
         // System.out.println(gridRes);
         // gridRes.hallo();
 
@@ -294,7 +294,7 @@ public class NetEx02 {
         }
     }
 
-    private static void printMatrice(int[][] matrix) {
+    public static void printMatrice(int[][] matrix) {
         for (int[] row : matrix) {
             for (int val : row)
                 System.out.print(val + "\t");

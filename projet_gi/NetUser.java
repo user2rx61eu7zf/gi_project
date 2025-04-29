@@ -1,7 +1,6 @@
 package projet_gi;
 
 import java.util.*;
-import projet_gi.MyGridRessource;
 import eduni.simjava.Sim_event;
 import gridsim.*;
 import gridsim.net.*;
@@ -19,6 +18,7 @@ class NetUser extends GridSim {
     private SimReport report_;
     private int[][] matA;
     private int[][] matB;
+    private int[][] matC;
 
     /**
      * Creates a new NetUser object with matrices
@@ -28,6 +28,7 @@ class NetUser extends GridSim {
         super(name, new SimpleLink(name + "_link", baud_rate, delay, MTU));
         this.matA = matA;
         this.matB = matB;
+        this.matC = new int[matA.length][matB[0].length]; // dimensions compatibles
         this.name_ = name;
         this.receiveList_ = new GridletList();
         this.list_ = new GridletList();
@@ -38,16 +39,16 @@ class NetUser extends GridSim {
 
         this.myId_ = super.getEntityId(name);
         write("Creating grid user: " + name + ", ID: " + this.myId_);
-
+        write("===============================================");
         write(name + ": Creating " + totalGridlet + " Gridlets");
         this.createGridlets(this.getEntityId(name));
+        write("===============================================");
     }
 
     public void body() {
         super.gridSimHold(10.0);
         LinkedList resList = super.getGridResourceList();
-        // System.out.println("AZLOAKOPDIAJDIQHD");
-        System.out.println(resList);
+        // System.out.println(resList);
         int totalResource = resList.size();
         int[] resourceID = new int[totalResource];
         String[] resourceName = new String[totalResource];
@@ -58,7 +59,7 @@ class NetUser extends GridSim {
         }
 
         // Submit Gridlets
-
+        write("===============================================");
         MyGridlet gl;
 
         for (int i = 0; i < list_.size(); i++) {
@@ -66,38 +67,46 @@ class NetUser extends GridSim {
                 write(name_ + ": Aucune ressource disponible !");
                 break;
             }
-            // write("il ya des ressource " + totalResource);
-            int index = i % totalResource;
-            if (index >= totalResource)
-                index = 0;
-            gl = (MyGridlet) list_.get(i);
-            write(name_ + " sending Gridlet #" + gl.getGridletID() + " to " + resourceName[index]);
-            System.out.println(Arrays.toString(gl.getLigneA()));
-            System.out.println(Arrays.toString(gl.getColonneB()));
-            // super.gridletSubmit(gl, resourceID[index]);
 
-            super.send(resourceID[0], GridSimTags.SCHEDULE_NOW, MyGridRessource.MY_CUSTOM_GRIDLET_TAG, // <- Tag
-                                                                                                       // personnalisé
+            // Sélectionne la ressource cible via round-robin
+            int targetResourceIndex = i % totalResource;
+            gl = (MyGridlet) list_.get(i);
+
+            write(name_ + " sending Gridlet #" + gl.getGridletID() + " to " + resourceName[targetResourceIndex]
+                    + " : " + Arrays.toString(gl.getLigneA()) + " " + Arrays.toString(gl.getColonneB()));
+
+            // Envoi à UNE seule ressource (celle sélectionnée par round-robin)
+            super.send(
+                    resourceID[targetResourceIndex], // ID de la ressource cible
+                    GridSimTags.SCHEDULE_NOW,
+                    MyGridRessource.MY_GRIDLET_SUBMIT,
                     gl);
 
         }
-
+        write("===============================================");
         // Receive results
         super.gridSimHold(5);
+        write("===============================================");
         for (int i = 0; i < list_.size(); i++) {
             Sim_event ev = new Sim_event();
             sim_get_next(ev);
             if (ev.get_tag() == GridSimTags.GRIDLET_RETURN) {
                 gl = (MyGridlet) ev.get_data();
                 receiveList_.add(gl);
-                write(name_ + " received Gridlet #" + gl.getGridletID() + " at " + GridSim.clock());
-                System.out.println(gl.getResult());
+                int ligneIndex = gl.getRow();
+                int colonneIndex = gl.getCol();
+                int valeur = gl.getResult();
+                matC[ligneIndex][colonneIndex] = valeur;
+
+                write(name_ + " received Gridlet #" + gl.getGridletID() + " at " + GridSim.clock() + " : "
+                        + gl.getResult());
 
             } else {
                 write(name_ + " : Événement inattendu avec tag = " + ev.get_tag());
             }
-        }
 
+        }
+        write("===============================================");
         /*
          * Ping
          * for (int i = 0; i < resourceID.length; i++) {
@@ -113,8 +122,11 @@ class NetUser extends GridSim {
         if (report_ != null) {
             report_.finalWrite();
         }
+        write("Matrice C = ");
+        NetEx02.printMatrice(matC);
+        write("===============================================");
+        // write(name_ + ": Completed at " + GridSim.clock());
 
-        write(name_ + ": Completed at " + GridSim.clock());
     }
 
     public GridletList getGridletList() {

@@ -1,7 +1,6 @@
 package projet_gi;
 
 import gridsim.Gridlet;
-import java.util.Arrays;
 
 public class MyGridlet extends Gridlet {
     private final int[] ligneA;
@@ -44,12 +43,4 @@ public class MyGridlet extends Gridlet {
         return col;
     }
 
-    @Override
-    public String toString() {
-        return String.format(
-                "C[%d][%d] = %d (ligneA=%s, colonneB=%s)",
-                row, col, resultat,
-                Arrays.toString(getLigneA()),
-                Arrays.toString(getColonneB()));
-    }
 }
