@@ -1,7 +1,8 @@
-package projet_gi;
+package projet_gi.src;
 
 import gridsim.*;
 import gridsim.net.*;
+
 import java.util.*;
 
 public class NetEx02 {

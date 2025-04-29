@@ -1,4 +1,4 @@
-package projet_gi;
+package projet_gi.src;
 
 import gridsim.GridResource;
 import gridsim.GridSim;
@@ -6,6 +6,7 @@ import gridsim.GridSimTags;
 import gridsim.Gridlet;
 import gridsim.ResourceCharacteristics;
 import gridsim.net.Link;
+
 import java.util.LinkedList;
 import eduni.simjava.Sim_event;
 

@@ -1,4 +1,4 @@
-package projet_gi;
+package projet_gi.src;
 
 import gridsim.Gridlet;
 
